@@ -35,25 +35,19 @@ export default function Hero() {
           </p>
 
           <div className={styles.actions}>
-            <a className={styles.primary} href="/candra-ardianto-portfolio.pdf">
-              View portfolio <span aria-hidden="true">→</span>
+            <a className={styles.primary} href="#projects">
+              Explore projects <span aria-hidden="true">→</span>
             </a>
-            <a className={styles.secondary} href="https://linkedin.com/in/candra-ardianto-pd" target="_blank" rel="noopener noreferrer">
-              LinkedIn
+            <a className={styles.secondary} href="/candra-ardianto-portfolio.pdf">
+              Portfolio PDF
             </a>
             <a className={styles.secondary} href="/candra-ardianto-cv.pdf">
               Download CV
             </a>
+            <a className={styles.profileLink} href="https://linkedin.com/in/candra-ardianto-pd" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
           </div>
-
-          <nav className={styles.projects} aria-label="Project demos">
-            {projects.map(({ name, href, icon }) => (
-              <a className={styles.project} key={name} href={href} target="_blank" rel="noopener noreferrer">
-                <Image src={icon} width={16} height={16} alt="" />
-                {name} <span aria-hidden="true">↗</span>
-              </a>
-            ))}
-          </nav>
         </div>
 
         <div className={styles.portrait}>
@@ -75,6 +69,21 @@ export default function Hero() {
           </div>
         ))}
       </dl>
+
+      <div role="region" id="projects" className={styles.projectSection} aria-labelledby="projects-title">
+        <h2 id="projects-title">Selected projects</h2>
+        <ul className={styles.projects}>
+          {projects.map(({ name, href, icon }) => (
+            <li key={name}>
+              <a className={styles.project} href={href} target="_blank" rel="noopener noreferrer">
+                <Image src={icon} width={32} height={32} alt="" />
+                <span>{name}</span>
+                <span className={styles.projectArrow} aria-hidden="true">↗</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }

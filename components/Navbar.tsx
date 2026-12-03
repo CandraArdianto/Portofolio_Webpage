@@ -12,8 +12,8 @@ export default function Navbar() {
   }, []);
 
   const links = [
-    { label: "Work", href: "/#work" },
-    { label: "Portfolio", href: "/candra-ardianto-portfolio.pdf" },
+    { label: "Projects", href: "/#projects" },
+    { label: "Experience", href: "/#work" },
     { label: "Skills", href: "/#skills" },
     { label: "Education", href: "/#education" },
     { label: "Contact", href: "/#contact" },
@@ -58,6 +58,7 @@ export default function Navbar() {
           onClick={() => setMenuOpen(!menuOpen)}
           style={{ background: "none", border: "none", cursor: "pointer", padding: 4, display: "none" }}
           aria-label="Toggle menu"
+          aria-expanded={menuOpen}
         >
           <div style={{ width: 22, height: 2, background: "var(--text)", marginBottom: 5, transition: "all 0.3s", transform: menuOpen ? "rotate(45deg) translate(5px, 5px)" : "none" }} />
           <div style={{ width: 22, height: 2, background: "var(--text)", marginBottom: 5, opacity: menuOpen ? 0 : 1, transition: "all 0.3s" }} />
