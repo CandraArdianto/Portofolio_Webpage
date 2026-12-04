@@ -11,7 +11,7 @@ const stats = [
 const projects = [
   { name: "Cofibean AI", href: "https://cofibeanai.vercel.app/chat", icon: "/Cofibean_AI-32x32.png" },
   { name: "Nusantara Toon", href: "https://nusantaratoon.vercel.app/", icon: "/nusantara-toon-icon.png" },
-  { name: "Gemati demo", href: "https://berceritaproject.vercel.app/", icon: "/gemati-icon.png" },
+  { name: "Gemati", href: "https://berceritaproject.vercel.app/", icon: "/gemati-icon.png" },
   { name: "Cargo 3D", href: "https://cargo3d-bice.vercel.app/", icon: "/cargo3d-icon.svg" },
 ];
 
